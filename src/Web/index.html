@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111218">
+  <title>司凤音乐盒</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>司凤<span>音乐盒</span></h1>
+      <div id="connection" role="status">正在连接电脑</div>
+    </header>
+    <section id="pair" hidden aria-label="连接电脑">
+      <form id="pair-form">
+        <label for="code">电脑端 6 位访问码</label>
+        <div class="pair-field">
+          <input id="code" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" minlength="6" maxlength="6" pattern="[A-Za-z0-9]{6}" required>
+          <button type="submit">连接</button>
+        </div>
+      </form>
+    </section>
+    <p id="error" role="alert" hidden></p>
+    <p id="empty" hidden>在电脑端点击「配置」，选择主音效文件夹。</p>
+    <section id="grid" aria-label="音效分类" hidden></section>
+  </main>
+  <footer id="controls" hidden>
+    <button id="stop" type="button"><span class="stop-icon" aria-hidden="true"></span>停止播放</button>
+  </footer>
+</body>
+</html>
